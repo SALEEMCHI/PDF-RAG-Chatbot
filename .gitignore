@@ -1,0 +1,29 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# API keys and secrets
+.env
+.streamlit/secrets.toml
+
+# Streamlit
+.streamlit/config.toml
+
+# Temporary files
+*.log
+.DS_Store
+
+# Local PDF and generated data
+documents/
+
+# Backup files
+*_backup.py
+*_phase2_backup.py
+
+# Local testing scripts
+test_*.py
+check_*.py
+inspect_*.py
